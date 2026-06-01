@@ -1,0 +1,52 @@
+{
+  "name": "bus-factor-map",
+  "version": "0.1.0",
+  "description": "Analyze git history to find files and modules with single-maintainer bus factor risk.",
+  "type": "module",
+  "bin": {
+    "bus-factor-map": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "npm run build && npm test",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "bus-factor",
+    "maintainers",
+    "open-source",
+    "git",
+    "sustainability",
+    "code-ownership"
+  ],
+  "homepage": "https://github.com/kunalsikri94/bus-factor-map#readme",
+  "bugs": {
+    "url": "https://github.com/kunalsikri94/bus-factor-map/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunalsikri94/bus-factor-map.git"
+  },
+  "author": "Kunal Sikri",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  }
+}

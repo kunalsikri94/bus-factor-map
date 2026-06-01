@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+bus-factor-map.html
+bus-factor-map.json
