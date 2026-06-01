@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add Dependabot configuration for weekly npm dependency review.
+
 ## 0.1.0
 
 - Initial public version.
